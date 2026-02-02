@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="game-header">
+            <h1 class="game-title">NEON <span class="highlight">SNAKE</span></h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">SCORE</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">HIGH SCORE</span>
+                    <span class="value" id="high-score">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-area">
+            <div class="canvas-wrapper">
+                <canvas id="game-canvas" width="400" height="400"></canvas>
+                
+                <div id="start-screen" class="overlay active">
+                    <div class="glass-panel">
+                        <h2>Ready to Play?</h2>
+                        <p>Use Arrow Keys or Swipe to Move</p>
+                        <button id="start-btn" class="primary-btn">START GAME</button>
+                    </div>
+                </div>
+
+                <div id="game-over-screen" class="overlay">
+                    <div class="glass-panel">
+                        <h2>GAME OVER</h2>
+                        <p>Final Score: <span id="final-score">0</span></p>
+                        <button id="restart-btn" class="primary-btn">PLAY AGAIN</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mobile-controls">
+                <div class="control-row">
+                    <button class="control-btn up" data-dir="ArrowUp">↑</button>
+                </div>
+                <div class="control-row">
+                    <button class="control-btn left" data-dir="ArrowLeft">←</button>
+                    <button class="control-btn down" data-dir="ArrowDown">↓</button>
+                    <button class="control-btn right" data-dir="ArrowRight">→</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
